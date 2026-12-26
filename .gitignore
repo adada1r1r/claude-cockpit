@@ -1,0 +1,25 @@
+# Claude Code engine-generated editor types (written per machine, not source)
+.claude-plugin/types/
+
+# Claude Code MCP bundle cache (written by older engines)
+.mcpb-cache/
+
+# Node (only if you add tooling; none is required to run this mod)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
