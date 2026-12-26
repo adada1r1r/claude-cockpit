@@ -1,0 +1,20 @@
+{
+  "name": "cockpit-for-claude-code",
+  "version": "0.1.0",
+  "description": "A bar above the Claude Code prompt: context / 5h / 7d usage rings, prompt-cache warmth, and a one-press Master Prompt rewrite. Reads Claude Code's own numbers; no extra model calls.",
+  "author": { "name": "adada1r1r" },
+  "homepage": "https://github.com/adada1r1r/claude-cockpit",
+  "repository": "https://github.com/adada1r1r/claude-cockpit",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "claude-code-mod",
+    "statusline",
+    "usage",
+    "context-window",
+    "prompt-cache",
+    "dashboard"
+  ],
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "cockpit-for-claude-code",
+  "owner": { "name": "adada1r1r" },
+  "description": "Claude Cockpit — a usage, context, and prompt-cache bar above the Claude Code prompt, with a one-press Master Prompt rewrite.",
+  "plugins": [{ "name": "cockpit-for-claude-code", "source": "./" }]
+}
